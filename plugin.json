@@ -1,0 +1,28 @@
+{
+  "name": "starters",
+  "version": "1.0.0",
+  "description": "Inert Next.js test-billing and Fastify API starter recipes.",
+  "author": "Aotus",
+  "license": "MIT",
+  "skills": "skills",
+  "aotus": {
+    "apps": [
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "starters": "starters",
+    "categories": [
+      "templates"
+    ],
+    "icon": "icon.svg"
+  },
+  "homepage": "https://github.com/AotusAI/starters",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/starters.git"
+  }
+}
