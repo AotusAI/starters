@@ -1,6 +1,6 @@
 {
   "name": "starters",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Inert Next.js test-billing and Fastify API starter recipes.",
   "author": "Aotus",
   "license": "MIT",
@@ -11,8 +11,8 @@
       "cli"
     ],
     "minVersions": {
-      "agent": "1.1.8",
-      "cli": "1.1.10"
+      "agent": "1.0.0",
+      "cli": "1.0.0"
     },
     "starters": "starters",
     "categories": [
